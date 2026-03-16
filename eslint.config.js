@@ -4,6 +4,13 @@ export default [
   ...markdown.configs.processor,
 
   {
+    files: ["**/*.md/**"],
+    rules: {
+      "no-unused-vars": "error",
+    },
+  },
+
+  {
     files: ["**/*.md"],
     plugins: { markdown },
     language: "markdown/gfm",
